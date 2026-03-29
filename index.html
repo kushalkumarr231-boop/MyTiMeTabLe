@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Schedule</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="noise"></div>
+
+  <header>
+    <div class="header-inner">
+      <div class="header-left">
+        <span class="header-tag">MASTER SCHEDULE</span>
+        <h1>Your Daily<br /><em>Power Routine</em></h1>
+        <p class="header-sub">Built around college · gym · stock market · startup · and sleep</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat-card">
+          <span class="stat-num">7h</span>
+          <span class="stat-label">Total Rest</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">3h</span>
+          <span class="stat-label">Study</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">1h</span>
+          <span class="stat-label">Stocks</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">45m</span>
+          <span class="stat-label">Gym</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="tab-bar">
+      <button class="tab active" data-day="weekday">
+        <span class="tab-label">Mon – Fri</span>
+        <span class="tab-desc">Hustle days</span>
+      </button>
+      <button class="tab" data-day="saturday">
+        <span class="tab-label">Saturday</span>
+        <span class="tab-desc">Startup day</span>
+      </button>
+      <button class="tab" data-day="sunday">
+        <span class="tab-label">Sunday</span>
+        <span class="tab-desc">Full free</span>
+      </button>
+    </div>
+
+    <!-- WEEKDAY -->
+    <div class="day-panel active" id="weekday">
+      <div class="section-heading">Morning</div>
+      <div class="block sleep">
+        <div class="time-col">6:15 AM</div>
+        <div class="icon-col">☀️</div>
+        <div class="info-col">
+          <div class="block-title">Wake up & get ready</div>
+          <div class="block-note">Freshen up · breakfast · pack bag</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-sleep">Sleep</span></div>
+      </div>
+      <div class="block travel">
+        <div class="time-col">7:00 AM</div>
+        <div class="icon-col">🚌</div>
+        <div class="info-col">
+          <div class="block-title">Bus to college — nap on the way</div>
+          <div class="block-note">1.5 hr · counts as rest · arrive fresh</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-travel">Travel</span></div>
+      </div>
+
+      <div class="section-heading">College</div>
+      <div class="block college">
+        <div class="time-col">8:30 AM</div>
+        <div class="icon-col">📚</div>
+        <div class="info-col">
+          <div class="block-title">Classes begin</div>
+          <div class="block-note">Stay active · take short notes</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-college">College</span></div>
+      </div>
+      <div class="block study">
+        <div class="time-col">1:00 PM</div>
+        <div class="icon-col">🍱</div>
+        <div class="info-col">
+          <div class="block-title">Lunch + quick revision</div>
+          <div class="block-note">Eat (15 min) · revise notes or read (15 min)</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-study">Study</span></div>
+      </div>
+      <div class="block college">
+        <div class="time-col">1:30 PM</div>
+        <div class="icon-col">🎓</div>
+        <div class="info-col">
+          <div class="block-title">Afternoon classes</div>
+          <div class="block-note">Till 4:30 PM</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-college">College</span></div>
+      </div>
+
+      <div class="section-heading">Evening</div>
+      <div class="block travel">
+        <div class="time-col">5:00 PM</div>
+        <div class="icon-col">🚌</div>
+        <div class="info-col">
+          <div class="block-title">Bus back to hostel</div>
+          <div class="block-note">Stock news · flashcards · light revision (2 hrs)</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-travel">Travel</span></div>
+      </div>
+      <div class="block gym">
+        <div class="time-col">7:15 PM</div>
+        <div class="icon-col">💪</div>
+        <div class="info-col">
+          <div class="block-title">Gym workout</div>
+          <div class="block-note">45 min focused session · ends 8:00 PM</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-gym">Gym</span></div>
+      </div>
+      <div class="block food">
+        <div class="time-col">8:00 PM</div>
+        <div class="icon-col">🍽️</div>
+        <div class="info-col">
+          <div class="block-title">Dinner + wind down</div>
+          <div class="block-note">Eat · shower · relax 30 min</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-food">Food</span></div>
+      </div>
+
+      <div class="section-heading">Night Study Block</div>
+      <div class="block stock">
+        <div class="time-col">8:30 PM</div>
+        <div class="icon-col">📈</div>
+        <div class="info-col">
+          <div class="block-title">Stock market study</div>
+          <div class="block-note">1 hr · charts · analysis · paper trading</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-stock">Stocks</span></div>
+      </div>
+      <div class="block study highlight">
+        <div class="time-col">9:30 PM</div>
+        <div class="icon-col">📖</div>
+        <div class="info-col">
+          <div class="block-title">University syllabus — deep study</div>
+          <div class="block-note">3 hrs · two 90-min sessions with 10 min break</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-study">Study</span></div>
+      </div>
+      <div class="block sleep">
+        <div class="time-col">12:30 AM</div>
+        <div class="icon-col">🌙</div>
+        <div class="info-col">
+          <div class="block-title">Wind down & sleep</div>
+          <div class="block-note">No screen · 5.75 hrs + 1.5 bus nap = ~7 hrs total</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-sleep">Sleep</span></div>
+      </div>
+    </div>
+
+    <!-- SATURDAY -->
+    <div class="day-panel" id="saturday">
+      <div class="section-heading">Morning</div>
+      <div class="block sleep">
+        <div class="time-col">7:00 AM</div>
+        <div class="icon-col">😴</div>
+        <div class="info-col">
+          <div class="block-title">Wake up — no alarm</div>
+          <div class="block-note">7 hrs full sleep recovery</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-sleep">Sleep</span></div>
+      </div>
+      <div class="block stock">
+        <div class="time-col">8:30 AM</div>
+        <div class="icon-col">📈</div>
+        <div class="info-col">
+          <div class="block-title">Stock market — weekly review</div>
+          <div class="block-note">1 hr · watchlist · strategy planning</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-stock">Stocks</span></div>
+      </div>
+
+      <div class="section-heading">Startup Block</div>
+      <div class="block startup highlight">
+        <div class="time-col">9:30 AM</div>
+        <div class="icon-col">🚀</div>
+        <div class="info-col">
+          <div class="block-title">Startup — Session 1</div>
+          <div class="block-note">2.5 hrs deep work · product · research · building</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-startup">Startup</span></div>
+      </div>
+      <div class="block food">
+        <div class="time-col">12:00 PM</div>
+        <div class="icon-col">🍱</div>
+        <div class="info-col">
+          <div class="block-title">Lunch break</div>
+          <div class="block-note">Eat + short walk or rest (45 min)</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-food">Food</span></div>
+      </div>
+      <div class="block startup highlight">
+        <div class="time-col">12:45 PM</div>
+        <div class="icon-col">🚀</div>
+        <div class="info-col">
+          <div class="block-title">Startup — Session 2</div>
+          <div class="block-note">2.5 hrs · execution · networking · review</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-startup">Startup</span></div>
+      </div>
+
+      <div class="section-heading">Afternoon</div>
+      <div class="block study">
+        <div class="time-col">3:15 PM</div>
+        <div class="icon-col">📖</div>
+        <div class="info-col">
+          <div class="block-title">University catch-up study</div>
+          <div class="block-note">1.5 hrs · review weak areas from the week</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-study">Study</span></div>
+      </div>
+      <div class="block free">
+        <div class="time-col">4:45 PM</div>
+        <div class="icon-col">🎮</div>
+        <div class="info-col">
+          <div class="block-title">Free time — recharge</div>
+          <div class="block-note">Hobby · walk · social · you deserve it</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-free">Free</span></div>
+      </div>
+      <div class="block gym">
+        <div class="time-col">7:15 PM</div>
+        <div class="icon-col">💪</div>
+        <div class="info-col">
+          <div class="block-title">Gym</div>
+          <div class="block-note">45 min · ends 8:00 PM</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-gym">Gym</span></div>
+      </div>
+      <div class="block sleep">
+        <div class="time-col">11:00 PM</div>
+        <div class="icon-col">🌙</div>
+        <div class="info-col">
+          <div class="block-title">Sleep</div>
+          <div class="block-note">Full 7 hrs recovery night</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-sleep">Sleep</span></div>
+      </div>
+    </div>
+
+    <!-- SUNDAY -->
+    <div class="day-panel" id="sunday">
+      <div class="section-heading">Morning</div>
+      <div class="block sleep">
+        <div class="time-col">7:30 AM</div>
+        <div class="icon-col">😴</div>
+        <div class="info-col">
+          <div class="block-title">Wake up naturally</div>
+          <div class="block-note">Full rest · no alarm · body recharge</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-sleep">Sleep</span></div>
+      </div>
+      <div class="block food">
+        <div class="time-col">8:00 AM</div>
+        <div class="icon-col">☕</div>
+        <div class="info-col">
+          <div class="block-title">Slow breakfast</div>
+          <div class="block-note">Enjoy your morning · no rush</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-food">Food</span></div>
+      </div>
+
+      <div class="section-heading">All Day</div>
+      <div class="block free highlight sunday-free">
+        <div class="time-col">9:00 AM</div>
+        <div class="icon-col">🌟</div>
+        <div class="info-col">
+          <div class="block-title">Completely free — your day</div>
+          <div class="block-note">Friends · movies · explore · rest · zero obligations</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-free">Free</span></div>
+      </div>
+      <div class="block gym">
+        <div class="time-col">7:15 PM</div>
+        <div class="icon-col">💪</div>
+        <div class="info-col">
+          <div class="block-title">Gym (optional)</div>
+          <div class="block-note">Light session or active rest · your call</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-gym">Gym</span></div>
+      </div>
+      <div class="block sleep">
+        <div class="time-col">11:00 PM</div>
+        <div class="icon-col">🌙</div>
+        <div class="info-col">
+          <div class="block-title">Sleep — prep for the week</div>
+          <div class="block-note">Rest well · big week starts tomorrow</div>
+        </div>
+        <div class="tag-col"><span class="tag tag-sleep">Sleep</span></div>
+      </div>
+    </div>
+
+    <div class="legend">
+      <div class="legend-title">Category Key</div>
+      <div class="legend-items">
+        <span class="legend-item"><span class="dot dot-sleep"></span>Sleep / Rest</span>
+        <span class="legend-item"><span class="dot dot-college"></span>College</span>
+        <span class="legend-item"><span class="dot dot-study"></span>Study</span>
+        <span class="legend-item"><span class="dot dot-stock"></span>Stocks</span>
+        <span class="legend-item"><span class="dot dot-gym"></span>Gym</span>
+        <span class="legend-item"><span class="dot dot-startup"></span>Startup</span>
+        <span class="legend-item"><span class="dot dot-travel"></span>Travel</span>
+        <span class="legend-item"><span class="dot dot-free"></span>Free</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
